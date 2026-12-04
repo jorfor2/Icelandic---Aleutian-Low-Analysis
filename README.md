@@ -1,6 +1,7 @@
 # Aleutian - Icelandic seesaw: a window of opportunity for the Northern Hemisphere?
 
 Climatology III – poster project (HS26, University of Bern)
+
 Authors: Jordi Fornés Mengual and Simone Pellegrini
 Notebook: `AL_IL_seesaw.ipynb`
 
