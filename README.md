@@ -52,6 +52,7 @@ This project asks two questions:
 │   └── era5_tp_feb_daily_1deg.nc
 └── reduce_era5.py            (only needed to rebuild ERA5_daily/)
 ```
+Note: files are not included in this GitHub repository due to limitation of uploading space.
 
 ## Data
 
