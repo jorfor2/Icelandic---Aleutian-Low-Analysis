@@ -1,4 +1,4 @@
-# Aleutian - Icelandic seesaw: a window of opportunity for the Northern Hemisphere?
+# Aleutian - Icelandic seesaw: a window of opportunity for northern Europe?
 
 Climatology III – poster project (HS26, University of Bern)
 
